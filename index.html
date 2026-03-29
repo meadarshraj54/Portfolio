@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -24,6 +24,11 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
 
     <script
       type="text/javascript"
@@ -61,25 +66,32 @@
       <main id="hero" class="hero">
         <div class="left profile-container fade-up">
           <div class="profile-circle">
-            <img src="images/profile.jpg" alt="Adarsh Raj" class="profile-image" />
+            <img
+              src="images/profile.jpg"
+              alt="Adarsh Raj"
+              class="profile-image"
+            />
           </div>
         </div>
         <div class="right fade-up">
-          <h1 class="hi">Hi, It's <span class="name">Adarsh</span></h1>
+          <h1 class="hi">Hi, It's <span class="name">Adarsh Raj</span></h1>
           <div class="subtitle" id="changing-title">Student</div>
           <p class="desc">
-            I’m a third-year B.Tech CSE student and web developer, deeply
-            passionate about Data Structures and Algorithms. I thrive on solving
-            complex problems while crafting intuitive and efficient web
-            solutions. My blend of technical expertise and creativity allows me
-            to deliver impactful results both in coding challenges and
-            real-world projects.
+            Hi, I'm Adarsh Raj, a 3rd-year Computer Science student with a
+            strong focus on backend development and problem solving.<br />
+            I primarily work with Spring Boot to build scalable and structured
+            backend systems, and I enjoy designing clean APIs and efficient
+            service architectures. <br />Alongside development, I actively
+            practice data structures and algorithms to strengthen my
+            problem-solving skills.<br />
+            I'm particularly interested in building reliable systems and
+            continuously improving my understanding of system design and
+            real-world backend engineering.
           </p>
 
           <script>
             const titles = [
-              "AI/ML Engineer",
-              "Full Stack Developer",
+              "Backend Engineer",
               "DSA Enthusiast",
               "Learner",
               "Problem Solver",
@@ -97,24 +109,41 @@
           </script>
 
           <div class="socials">
-            <a class="social" href="https://x.com/me_adarshraj?s=09" target="_blank"><i class="ri-twitter-line"></i></a>
+            <a
+              class="social"
+              href="https://x.com/me_adarshraj?s=09"
+              target="_blank"
+            >
+              <i class="devicon-twitter-original"></i>
+            </a>
+
             <a
               class="social"
               href="https://leetcode.com/u/me_adarshraj/"
               target="_blank"
-              ><i class="ri-code-line"></i
-            ></a>
-            <a class="social" href="https://github.com/meadarshraj54" target="_blank"><i class="ri-github-line"></i></a>
+            >
+              <i class="ri-code-line"></i>
+            </a>
+
+            <a
+              class="social"
+              href="https://github.com/meadarshraj54"
+              target="_blank"
+            >
+              <i class="devicon-github-original"></i>
+            </a>
+
             <a
               class="social"
               href="https://www.linkedin.com/in/adarsh-raj-450756280/"
               target="_blank"
-              ><i class="ri-linkedin-line"></i
-            ></a>
+            >
+              <i class="devicon-linkedin-plain"></i>
+            </a>
           </div>
 
           <div class="cta">
-            <button class="btn primary" onclick="location.href='#contact'">
+            <button class="btn primary" onclick="location.href = '#contact'">
               Let's Talk
             </button>
             <!-- <button class="btn outline" onclick="alert('Link to more content')">
@@ -124,75 +153,103 @@
         </div>
       </main>
 
-      <!-- Skills -->
       <section id="skills">
         <h2 class="section-title fade-up">Technical Skills</h2>
-        <div class="grid">
-          <div class="card fade-up">
+
+        <div class="skills-wrapper">
+          <!-- Languages -->
+          <div class="skill-group fade-up">
             <h3>Languages</h3>
-            <p class="muted">Java • Python • C</p>
-            <div class="skill">
-              <span>Java</span>
-              <div class="skillbar">
-                <i style="width: 85%"><span class="percent">85%</span></i>
+            <div class="skills-row">
+              <div class="skill-box">
+                <i class="devicon-java-plain colored"></i><span>Java</span>
               </div>
-            </div>
-            <div class="skill">
-              <span>Python</span>
-              <div class="skillbar">
-                <i style="width: 80%"><span class="percent">80%</span></i>
+              <div class="skill-box">
+                <i class="devicon-python-plain colored"></i><span>Python</span>
               </div>
+              <div class="skill-box">
+                <i class="devicon-c-plain colored"></i><span>C</span>
+              </div>
+              <!-- <div class="skill-box">
+                <i class="devicon-cplusplus-plain colored"></i><span>C++</span>
+              </div> -->
             </div>
-            <div class="skill">
-              <span>C</span>
-              <div class="skillbar">
-                <i style="width: 85%"><span class="percent">85%</span></i>
+          </div>
+
+          <!-- Frameworks -->
+          <div class="skill-group fade-up">
+            <h3>Frameworks</h3>
+            <div class="skills-row">
+              <div class="skill-box">
+                <i class="devicon-spring-plain colored"></i>
+                <span>Spring Boot</span>
+              </div>
+
+              <div class="skill-box">
+                <i class="devicon-hibernate-plain colored"></i>
+                <span>Hibernate</span>
               </div>
             </div>
           </div>
 
-          <div class="card fade-up">
-            <h3>DSA</h3>
-            <p class="muted">Arrays • Recursion • DP</p>
-            <div class="skill">
-              <span>Arrays</span>
-              <div class="skillbar">
-                <i style="width: 72%"><span class="percent">72%</span></i>
+          <!-- Databases -->
+          <div class="skill-group fade-up">
+            <h3>Databases</h3>
+            <div class="skills-row">
+              <div class="skill-box">
+                <i class="devicon-mongodb-plain colored"></i
+                ><span>MongoDB</span>
               </div>
-            </div>
-            <div class="skill">
-              <span>Recursion</span>
-              <div class="skillbar">
-                <i style="width: 52%"><span class="percent">52%</span></i>
+              <div class="skill-box">
+                <i class="devicon-mysql-plain colored"></i><span>MySQL</span>
               </div>
-            </div>
-            <div class="skill">
-              <span>DP</span>
-              <div class="skillbar">
-                <i style="width: 30%"><span class="percent">30%</span></i>
+              <div class="skill-box">
+                <i class="devicon-postgresql-plain colored"></i
+                ><span>PostgreSQL</span>
               </div>
             </div>
           </div>
 
-          <div class="card fade-up">
-            <h3>Development</h3>
-            <p class="muted">JavaScript • React • Node.js</p>
-            <div class="skill">
-              <span>JavaScript</span>
-              <div class="skillbar">
-                <i style="width: 82%"><span class="percent">82%</span></i>
+          <div class="skill-group fade-up">
+            <h3>DevOps & Tools</h3>
+            <div class="skills-row">
+              <div class="skill-box">
+                <i class="devicon-docker-plain colored"></i>
+                <span>Docker</span>
+              </div>
+
+              <div class="skill-box">
+                <i class="devicon-kubernetes-plain colored"></i>
+                <span>Kubernetes</span>
+              </div>
+
+              <div class="skill-box">
+                <i class="devicon-github-original colored"></i>
+                <span>GitHub</span>
+              </div>
+
+              <div class="skill-box">
+                <i class="devicon-apachekafka-original colored"></i>
+                <span>Kafka</span>
+              </div>
+
+              <div class="skill-box">
+                <i class="devicon-swagger-plain colored"></i>
+                <span>Swagger</span>
               </div>
             </div>
-            <div class="skill">
-              <span>React</span>
-              <div class="skillbar">
-                <i style="width: 62%"><span class="percent">62%</span></i>
+          </div>
+
+          <!-- IDEs -->
+          <div class="skill-group fade-up">
+            <h3>IDEs</h3>
+            <div class="skills-row">
+              <div class="skill-box">
+                <i class="devicon-vscode-plain colored"></i><span>VS Code</span>
               </div>
-            </div>
-            <div class="skill">
-              <span>Node.js</span>
-              <div class="skillbar">
-                <i style="width: 46%"><span class="percent">46%</span></i>
+              <div class="skill-box">
+                <i class="devicon-intellij-plain colored"></i
+                ><span>IntelliJ</span>
               </div>
             </div>
           </div>
@@ -206,7 +263,7 @@
           <div class="card fade-up">
             <h3>B.Tech in Computer Science</h3>
             <p class="primary">Dev Bhoomi Uttarakhand University</p>
-            <p class="muted">2023 - 2027</p>
+            <p class="muted">2023 - 2027 • 9.2 CGPA</p>
           </div>
           <div class="card fade-up">
             <h3>Higher Secondary (12th)</h3>
@@ -254,7 +311,7 @@
         <div class="grid">
           <div class="card fade-up">
             <h3>Azure Data Fundamentals</h3>
-            <p class="primary">MicroSoft</p>
+            <p class="primary">Microsoft</p>
             <p class="muted">Issued: June 2024</p>
             <a
               href="certificates\DP 900.pdf"
@@ -290,7 +347,7 @@
 
           <div class="card fade-up">
             <h3>Azure AI Fundamentals</h3>
-            <p class="primary">MicroSoft</p>
+            <p class="primary">Microsoft</p>
             <p class="muted">Issued: Mar 2025</p>
             <a
               href="certificates\AI 900.pdf"
@@ -305,21 +362,98 @@
       <!-- Projects -->
       <section id="projects">
         <h2 class="section-title fade-up">Projects</h2>
+
         <div class="grid">
+          <!-- Chat App -->
           <div class="card fade-up">
-            <h3>Will be Revealed Soon..</h3>
+            <h3>Real-Time Chat Application</h3>
+            <p class="primary">React • Spring Boot • WebSockets</p>
             <p>
-              Keep Connected....
-              <!-- <a href="#">View Project →</a> -->
+              Real-time chat system using WebSockets for instant bidirectional
+              communication. <br />
+              Implemented message flow with low latency and scalable backend
+              APIs.
             </p>
+            <p class="highlight">
+              Focus: Real-time systems • Event-driven communication
+            </p>
+            <a
+              href="https://github.com/meadarshraj54/chat-app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn primary"
+            >
+              Code
+            </a>
           </div>
-          <!-- ............. -->
-          <!-- <div class="card fade-up">
-            <h3>Stock Price Predictor</h3>
+
+          <!-- E-Commerce -->
+          <div class="card fade-up">
+            <h3>E-Commerce Backend</h3>
+            <p class="primary">Spring Boot • REST APIs • MySQL</p>
             <p>
-              Built LSTM-based time series predictor deployed on Flask.
+              A modular backend system with product catalog and order
+              workflows.<br />
+              Built RESTful APIs with clean service-layer architecture and
+              optimized database interactions.
             </p>
-          </div> -->
+            <p class="highlight">
+              Focus: Scalable APIs • System design fundamentals
+            </p>
+            <a
+              href="https://github.com/meadarshraj54/E-Commerce-Microservices"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn primary"
+            >
+              Code
+            </a>
+          </div>
+
+          <!-- Fitness App -->
+          <div class="card fade-up">
+            <h3>Fitness Tracking System</h3>
+            <p class="primary">Spring Boot • Java</p>
+            <p>
+              Developed a structured monolithic backend to manage workout logs
+              and user fitness data.<br />
+              Emphasized layered architecture and clear separation of concerns.
+            </p>
+            <p class="highlight">
+              Focus: Backend structuring • Clean architecture • Monolith
+              Architecture
+            </p>
+            <a
+              href="https://github.com/meadarshraj54/fitness-app"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn primary"
+            >
+              Code
+            </a>
+          </div>
+
+          <!-- Email Verification -->
+          <div class="card fade-up">
+            <h3>Email Verification Service</h3>
+            <p class="primary">Spring Boot • Token-Based Auth</p>
+            <p>
+              Built a secure email verification workflow with token generation,
+              validation, and expiration handling. Automated account activation
+              through integrated email services.
+            </p>
+            <p class="highlight">
+              Focus: Authentication flows • Security basics
+            </p>
+            <a
+              href="https://github.com/meadarshraj54/Email-Verification-System"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn primary"
+            >
+              Code
+            </a>
+          </div>
         </div>
       </section>
 
@@ -331,8 +465,8 @@
           <div class="contact-info card fade-up">
             <h3>Contact Details</h3>
             <p><strong>Email:</strong> itsadarshraj17@gmail.com</p>
-            <p><strong>Phone:</strong> +91 XXXX XXX XXX</p>
-            <p><strong>Location:</strong> DehraDun, Uttarakhand</p>
+            <p><strong>Phone:</strong> +91 94716 55825</p>
+            <p><strong>Location:</strong> Dehradun, Uttarakhand</p>
           </div>
 
           <!-- Right: Contact Form -->
@@ -370,7 +504,7 @@
 
       <footer>
         <div class="brand">Adarsh Raj</div>
-        <div class="muted">AI ML Engineer & DSA Enthusiast.</div>
+        <div class="muted">Backend Engineer & DSA Enthusiast.</div>
         <p>© 2025 Adarsh Raj. All rights reserved.</p>
       </footer>
     </div>
